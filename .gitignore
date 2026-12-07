@@ -1,0 +1,12 @@
+# 敏感信息：所有可能藏 Key 的文件统统不上传
+.env
+*.key
+secrets.txt
+
+# Python 运行时产生的缓存
+__pycache__/
+*.py[cod]
+
+# 虚拟环境
+venv/
+.venv/
